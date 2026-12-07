@@ -1,0 +1,12 @@
+{
+ "duration_s": 56.698,
+ "flash": [218, 222],
+ "fps": 30,
+ "note": "1 hook masts above Thames golden, 2 Atlantic/anchored waiting, 3 anchor drag grounding sandbank, 4 hull crack salvage, 5 luckily/unluckily wreck boats, 6 fireworks-shelf analogy golden, 7 exclusion survey boats, 8 masts lifted 2026, 9 museum memorial golden, 10 callback empty water golden",
+ "shots": [
+  {"id":1,"a":0,"b":222},{"id":2,"a":222,"b":501},{"id":3,"a":501,"b":746},
+  {"id":4,"a":746,"b":964},{"id":5,"a":964,"b":1147},{"id":6,"a":1147,"b":1330},
+  {"id":7,"a":1330,"b":1427},{"id":8,"a":1427,"b":1570},{"id":9,"a":1570,"b":1632},
+  {"id":10,"a":1632,"b":1701}
+ ]
+}

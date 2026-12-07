@@ -1,0 +1,119 @@
+{
+ "full_duration": 56.69825,
+ "sentence_sum_raw": 63.587082,
+ "scale": 0.8916630267764135,
+ "sentences": [
+  {
+   "sentence": "For eighty years, three rusty masts poked out of the Thames near Sheerness.",
+   "start": 0.0,
+   "end": 3.925,
+   "duration": 3.925,
+   "words": 13
+  },
+  {
+   "sentence": "Underneath them sat about fourteen hundred tons of wartime explosives.",
+   "start": 3.925,
+   "end": 7.401,
+   "duration": 3.476,
+   "words": 10
+  },
+  {
+   "sentence": "In August nineteen forty-four, the American Liberty ship Richard Montgomery crossed the Atlantic loaded with bombs for France.",
+   "start": 7.401,
+   "end": 13.07,
+   "duration": 5.669,
+   "words": 18
+  },
+  {
+   "sentence": "She anchored in the Thames Estuary, waiting to join a convoy across the Channel.",
+   "start": 13.07,
+   "end": 16.704,
+   "duration": 3.634,
+   "words": 14
+  },
+  {
+   "sentence": "On the twentieth of August, her anchor dragged, and she settled onto a sandbank at low tide.",
+   "start": 16.704,
+   "end": 21.052,
+   "duration": 4.348,
+   "words": 17
+  },
+  {
+   "sentence": "The sand held up her middle, while her heavy bow and stern hung unsupported.",
+   "start": 21.052,
+   "end": 24.871,
+   "duration": 3.819,
+   "words": 14
+  },
+  {
+   "sentence": "Her hull cracked, water flooded the front holds, and salvage crews raced to unload her.",
+   "start": 24.871,
+   "end": 28.902,
+   "duration": 4.031,
+   "words": 15
+  },
+  {
+   "sentence": "They recovered about half the cargo before rising water forced them to stop.",
+   "start": 28.902,
+   "end": 32.14,
+   "duration": 3.238,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, nobody was killed, and the wreck has never exploded.",
+   "start": 32.14,
+   "end": 35.167,
+   "duration": 3.027,
+   "words": 10
+  },
+  {
+   "sentence": "Unluckily, the rest of the bombs are still down there, slowly rusting.",
+   "start": 35.167,
+   "end": 38.247,
+   "duration": 3.08,
+   "words": 12
+  },
+  {
+   "sentence": "It is like a tall shelf of fireworks left in a shed for decades.",
+   "start": 38.247,
+   "end": 41.617,
+   "duration": 3.37,
+   "words": 14
+  },
+  {
+   "sentence": "Everyone tiptoes past, hoping nothing ever falls.",
+   "start": 41.617,
+   "end": 44.327,
+   "duration": 2.71,
+   "words": 7
+  },
+  {
+   "sentence": "Ships are banned from coming close, and survey boats still monitor the wreck.",
+   "start": 44.327,
+   "end": 47.565,
+   "duration": 3.238,
+   "words": 13
+  },
+  {
+   "sentence": "In twenty twenty-six, engineers finally lifted the three masts away, fearing one might collapse onto the cargo.",
+   "start": 47.565,
+   "end": 52.335,
+   "duration": 4.771,
+   "words": 17
+  },
+  {
+   "sentence": "The masts are safe in a museum now.",
+   "start": 52.335,
+   "end": 54.385,
+   "duration": 2.049,
+   "words": 8
+  },
+  {
+   "sentence": "The fourteen hundred tons underneath are still waiting.",
+   "start": 54.385,
+   "end": 56.698,
+   "duration": 2.313,
+   "words": 8
+  }
+ ]
+}
